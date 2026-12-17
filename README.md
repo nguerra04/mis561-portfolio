@@ -60,7 +60,7 @@ I am pursuing opportunities in business analytics, strategy, and consulting.
 
 - **[Power BI Training Story](https://public.tableau.com/views/PowerBITrainingCertifications_17902758013200/PowerBIStory):** An overview of my Power BI training and its applications to business analytics.
 
-- **[Adobe Express — Training and Certifications](./adobe):** Training in data storytelling, infographic design, generative AI-assisted content creation, and executive presentation design.
+- **[AI Fluency — Certifications](./ai):** Training in responsible AI use, effective prompting, and the application of generative AI in professional workflows.
 
 ## How I Use AI
 
